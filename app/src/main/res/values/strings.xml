@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">My Wishlist</string>
+    <string name="add_wish">Add wish</string>
+    <string name="edit_wish">Edit wish</string>
+    <string name="save_wish">Save wish</string>
+    <string name="saving">Saving…</string>
+    <string name="title">Title</string>
+    <string name="description">Notes (optional)</string>
+    <string name="search">Search wishes</string>
+    <string name="back">Back</string>
+    <string name="empty_title">Your wishlist is empty</string>
+    <string name="no_results">No matching wishes</string>
+    <string name="retry">Try again</string>
+    <string name="load_error">Couldn’t load your wishes. Your data has not been reset.</string>
+    <string name="save_error">Couldn’t save this change. Please try again.</string>
+    <string name="not_found">This wish is no longer available.</string>
+    <string name="title_error">Enter a title with 1–80 characters.</string>
+    <string name="description_error">Keep notes within 2,000 characters.</string>
+    <string name="delete_title">Delete wish?</string>
+    <string name="delete_message">Remove “%1$s” from your wishlist?</string>
+    <string name="delete_named">Delete %1$s</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="discard_title">Discard changes?</string>
+    <string name="discard_message">Your unsaved changes will be lost.</string>
+    <string name="discard">Discard</string>
+    <string name="keep_editing">Keep editing</string>
+    <plurals name="wish_count">
+        <item quantity="one">%d wish</item>
+        <item quantity="other">%d wishes</item>
+    </plurals>
+</resources>
